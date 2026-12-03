@@ -19,9 +19,10 @@ working directory}
 \item{fileName}{name of the files csv and bib file to be exported, defaults to "sources"}
 }
 \description{
-Collects the sources of all calcFunctions that are called in fullMFA
-and their respective bibtex entries in SOURCE_INFO.txt if available
-Saves a table with the calcFunctions, source names and bibtex keys as csv
+Collects the sources of all calcFunctions in the full function and their
+respective bibtex entries in SOURCE_INFO.txt if available.
+Saves a table with the calcFunctions, source names and bibtex keys as csv.
+Saves all bibtex entries in a .bib file.
 }
 \author{
 Leonie Schweiger, Falk Benke
